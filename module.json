@@ -1,0 +1,73 @@
+{
+  "artefact_paths": "module",
+  "artefacts": [
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_link.csv",
+      "rows_written": 417,
+      "semantic_type": "cube_link",
+      "sha256": "d87a4cedfcc98920becfea19223b31e2678e1bf9dd07ac1a72ab3c1eb3b20342",
+      "source_file": "artefacts/smcubes_artefacts/cube_link.csv",
+      "rows_expected": 417
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_structure_item_link.csv",
+      "rows_written": 885,
+      "semantic_type": "cube_structure_item_link",
+      "sha256": "43b8276af1fa50074d5b7367ea2a23a4c06c1b615db1c928f9708e4413987db4",
+      "source_file": "artefacts/smcubes_artefacts/cube_structure_item_link.csv",
+      "rows_expected": 885
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/logical_transformation_rule.csv",
+      "rows_written": 364,
+      "semantic_type": "logical_transformation_rule",
+      "sha256": "ea70a61f95e683454929b76be20bb9f3e1bc87407c1a6787d8f4ee75a4abb12d",
+      "source_file": "artefacts/smcubes_artefacts/logical_transformation_rule.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/routine.csv",
+      "rows_written": 2853,
+      "semantic_type": "routine",
+      "sha256": "43495bd1f6b696c4988d92f71554b82c2663461c4c2c2c3c6eb152a47c3883e4",
+      "source_file": "artefacts/smcubes_artefacts/routine.csv"
+    }
+  ],
+  "dependency_types": {
+    "derived_from": [],
+    "references": [
+      "freebird.input-layer.eil",
+      "freebird.input-extensions.c91",
+      "freebird.intermediate-cubes.c91",
+      "freebird.reference-output-layer.c91"
+    ]
+  },
+  "dependency_versions": {
+    "freebird.input-extensions.c91": "v1.3.0",
+    "freebird.input-layer.eil": "v1.3.0",
+    "freebird.intermediate-cubes.c91": "v1.3.0",
+    "freebird.reference-output-layer.c91": "v1.3.0"
+  },
+  "description": "C91 additions composed with unchanged FINREP modules.",
+  "module_id": "freebird.transformations.c91",
+  "module_type": "cube_links",
+  "publication_release": "v1.3.0",
+  "repository_source": {
+    "branch": "v1.3.0",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.transformations.c91"
+  },
+  "smcubes_standard": "2.0",
+  "status": "release",
+  "version": "v1.3.0",
+  "source_python": {
+    "repository": "https://github.com/bird-software-solutions/birdbench",
+    "path": "c91_next/src",
+    "built_with": "c91_next/tools/build_module.py",
+    "module_content_sha256": "d787f74aef735837a99c389c121dbd453673fb024577141e906754614bd5c53a",
+    "commit": "f0befcf2b"
+  }
+}
